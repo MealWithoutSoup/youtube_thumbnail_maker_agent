@@ -16,6 +16,10 @@ wheels/
 CLAUDE.md
 
 # data files
-/data
+data/output/*
+!data/output/.gitkeep
 *.mp3
 *.mp4
+
+# langgraph checkpoints
+.langgraph_api/
